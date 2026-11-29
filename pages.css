@@ -118,14 +118,10 @@ h2 { font-weight: 500; letter-spacing: -.015em; }
 .others a { border-radius: 6px; }
 .cta-box { border-radius: 6px; }
 
-/* ===== עיצוב 2026-11-29: נייר חם, דיו וצבע עץ; כותרות Suez One ישרות, פינות קטנות, בלי הילות ===== */
-:root { --gold: #9A4A22; --gold-dark: #7E3B1A; --forest: #1B1A17; --cream: #F3EEE4; --ink: #1B1A17; --muted: #5C564C; }
+/* ===== עיצוב 2026-11-29: הצבעים המקוריים נשארו; כותרות Suez One ישרות, פינות קטנות, בלי הילות ===== */
 h1, h2, h3, .serif, .hero h1 { font-style: normal !important; font-weight: 400; letter-spacing: -.01em; }
 .hero h1 { text-shadow: none; }
-.kicker { letter-spacing: 0; color: #F3EEE4; font-size: 14px; }
-.top { background: rgba(243,238,228,.96); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.kicker { letter-spacing: .04em; font-size: 14px; }
 .brand { letter-spacing: .04em; }
 .btn, .cta-small, .home-link, .skip { border-radius: 8px !important; box-shadow: none !important; }
 .btn:hover { transform: none; }
-.hero::after { background: linear-gradient(180deg, rgba(20,18,15,.1) 0%, rgba(20,18,15,.5) 55%, rgba(20,18,15,.9) 100%); }
-.btn-gold, .btn-gold:hover { color: #fff !important; }

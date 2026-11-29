@@ -9,7 +9,7 @@
     <meta name="keywords" content="עמדת צילום, עמדת צילום לאירועים, עמדת צילום לחתונה, עמדת צילום לבר מצווה, עמדת צילום לבת מצווה, עמדת סלפי, מגנטים לאירועים, צילום מגנטים, עמדת מגנטים, סטריפים לאירועים, פוטו בוט, photo booth, עמדת צילום עם הדפסה, עמדת צילום מעץ, עמדת צילום לאירוע עסקי, עמדת צילום ליום הולדת, Snap Box, סנאפ בוקס">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://snapbox.co.il/">
-    <meta name="theme-color" content="#F3EEE4">
+    <meta name="theme-color" content="#122117">
 
     <!-- תצוגה מקדימה כששולחים את הקישור בוואטסאפ / פייסבוק -->
     <meta property="og:type" content="website">
@@ -1180,82 +1180,42 @@ header nav { background: rgba(255,255,255,.75) !important; -webkit-backdrop-filt
     <!-- עיצוב Tailwind מקומפל מראש (במקום ה-CDN, שלא מיועד לאתר באוויר) -->
     <link rel="stylesheet" href="styles.css">
 <style id="sb-design-2026-11-29">
-/* ===== שכבת עיצוב 2026-11-29: Suez One + Heebo, נייר חם ודיו, צבע עץ אחד, בלי יער זוהר, בלי חלקיקים ובלי תנועות מוגזמות.
-   להחזרה: למחוק את הבלוק הזה ולהחזיר את קישור הגופנים הקודם ===== */
-:root{ --sb-paper:#F3EEE4; --sb-card:#FFFDF8; --sb-ink:#1B1A17; --sb-muted:#5C564C; --sb-line:#DED6C8; --sb-wood:#9A4A22; --sb-wood-soft:#EBDCCB; }
-html{ background:var(--sb-paper) !important; }
-body{ font-family:'Heebo',system-ui,sans-serif; color:var(--sb-ink); -webkit-font-smoothing:antialiased; background:var(--sb-paper) !important; }
+/* ===== שכבת עיצוב 2026-11-29: Suez One + Heebo, פינות קטנות, בלי תגים מסתובבים ובלי תנועות מוגזמות.
+   הצבעים (ירוק וזהב) ורקע היער נשארו כמו שהיו (בקשת הבעלים). להחזרה: למחוק את הבלוק הזה ולהחזיר את קישור הגופנים הקודם ===== */
+body{ font-family:'Heebo',system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
 .font-serif, h1, h2, .sb-window-quote, .sbx-pop__title{ font-family:'Suez One','Heebo',serif !important; font-style:normal !important; font-weight:400 !important; letter-spacing:-.01em; }
-/* בלי רקע יער מתחלף, בלי קרני אור, גחליליות, עלים וערפל */
-.sb-scenes, .sb-rays, .sb-mote, .sb-firefly, .sb-leaf, .sb-mist, #sbLeaves, .sb-scroll-cue, .gold-line, .sbx-planters, .sbx-ring-glow{ display:none !important; }
-.sb-hero-trees{ height:40px !important; min-height:0 !important; }
+.sb-scroll-cue, .sbx-planters, .sb-badge{ display:none !important; }
 .sb-tilt{ transform:none !important; }
 @keyframes sbFlipL{ from{opacity:0} to{opacity:1} } @keyframes sbFlipR{ from{opacity:0} to{opacity:1} }
 @keyframes sbRise3d{ from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:none} }
 @keyframes sbSpinIn{ from{opacity:0} to{opacity:1} } @keyframes sbPopIn{ from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:none} }
-@keyframes sbCharRise{ from{opacity:0} to{opacity:1} } @keyframes sbKen{ from{transform:none} to{transform:none} }
-/* כותרת עליונה: פס נקי */
-header nav{ border-radius:10px !important; background:rgba(255,253,248,.96) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; border:1px solid var(--sb-line) !important; box-shadow:none !important; }
-#sbMobileMenu{ border-radius:10px !important; background:var(--sb-card) !important; box-shadow:0 12px 30px -20px rgba(0,0,0,.4) !important; }
-header nav .text-gray-500{ color:var(--sb-muted) !important; }
-header nav [class*="tracking-[0.2em]"]{ letter-spacing:0 !important; text-transform:none; font-size:12px; }
-/* פתיח */
-body > section.animate-fade-in{ padding-top:11rem !important; padding-bottom:2.5rem !important; }
-body > section.animate-fade-in h1{ color:var(--sb-ink) !important; text-shadow:none !important; line-height:1.08 !important; font-size:clamp(2.6rem,7vw,5.4rem) !important; }
-body > section.animate-fade-in h1 span{ color:var(--sb-wood) !important; font-weight:400 !important; }
-.hero-tag-container{ margin-bottom:1rem; }
-.hero-tag{ letter-spacing:0 !important; color:var(--sb-wood) !important; text-shadow:none !important; font-size:1rem !important; }
-.sb-hero-sub{ color:var(--sb-muted) !important; font-weight:400 !important; text-shadow:none !important; }
-body > section.animate-fade-in a{ border-radius:8px !important; box-shadow:none !important; transform:none !important; }
-body > section.animate-fade-in a.bg-\[\#D4AF37\]{ background:var(--sb-ink) !important; color:#fff !important; }
-body > section.animate-fade-in a:not(.bg-\[\#D4AF37\]){ background:transparent !important; color:var(--sb-ink) !important; border:1px solid var(--sb-ink) !important; }
-/* צבע: זהב → עץ */
-.text-\[\#D4AF37\]{ color:var(--sb-wood) !important; }
-.bg-\[\#D4AF37\]{ background-color:var(--sb-ink) !important; color:#fff !important; }
-.bg-\[\#F3EFE4\]{ background-color:var(--sb-wood-soft) !important; }
-/* כרטיסים: נייר עם קו דק */
-.max-w-5xl, .sb-try-grid, #contact-form .form-container, #reviews > .max-w-6xl, .sb-faq > .max-w-4xl{
-  background:var(--sb-card) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important;
-  border:1px solid var(--sb-line) !important; border-radius:12px !important; box-shadow:none !important; }
-.sb-reviews-display-box, .sb-form-card{ background:var(--sb-paper) !important; border:1px solid var(--sb-line) !important; box-shadow:none !important; border-radius:10px !important; }
-.sb-field{ background:var(--sb-card) !important; border-radius:6px !important; }
-#package h2, .sb-faq h2{ font-size:clamp(2.4rem,5vw,3.6rem) !important; }
-#package [class*="tracking-[0.3em]"], .sb-faq [class*="tracking-[0.3em]"], [class*="tracking-[0.4em]"]{ letter-spacing:0 !important; font-size:.95rem !important; }
-#package .font-serif.text-2xl, .sb-faq-num, .sb-step span{ color:var(--sb-muted) !important; font-family:'Heebo',sans-serif !important; font-weight:700 !important; font-size:1rem !important; }
-/* גלריה */
-.marquee-container .gallery-item, .gallery-item{ border-radius:6px !important; box-shadow:none !important; border:1px solid var(--sb-line) !important; }
-/* פסי משפט: דיו על נייר במקום טקסט זוהר על יער */
-.sb-window{ min-height:0 !important; padding:5.5rem 1.5rem !important; background:var(--sb-ink); }
+@keyframes sbCharRise{ from{opacity:0} to{opacity:1} }
+/* כותרות ותוויות: בלי ריווח אותיות מוגזם, בלי טקסט באנגלית */
 .sb-window-kicker{ display:none !important; }
-.sb-window-quote{ color:var(--sb-paper) !important; text-shadow:none !important; font-size:clamp(2.2rem,5.5vw,4.4rem) !important; }
-.sb-window-quote::after{ content:""; display:block; width:56px; height:3px; background:var(--sb-wood-soft); margin:1.4rem auto 0; }
-/* כפתורים */
-header nav a.rounded-full, main a.rounded-full, main button.rounded-full, form button.rounded-full, a.rounded-full, button.rounded-full, .sbx-shoot, .sb-shoot, .sb-submit-button, .sb-legal a, .sbx-modes, .sbx-mode, .sb-status{ border-radius:8px !important; box-shadow:none !important; }
-.sb-shoot::after{ display:none !important; }
+[class*="tracking-[0.2em]"], [class*="tracking-[0.3em]"], [class*="tracking-[0.4em]"], [class*="tracking-[0.5em]"], .tracking-widest, .hero-tag{ letter-spacing:.02em !important; }
+body > section.animate-fade-in h1{ line-height:1.08 !important; }
+.sb-hero-sub{ font-weight:400 !important; }
+#package .font-serif.text-2xl, .sb-faq-num, .sb-step span{ font-family:'Heebo',sans-serif !important; font-weight:700 !important; font-size:1rem !important; }
+/* כרטיסים: נייר חם ואטום, פינות קטנות */
+.max-w-5xl, .sb-try-grid, #contact-form .form-container, #reviews > .max-w-6xl, .sb-faq > .max-w-4xl{
+  background:#F6F1E7 !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important;
+  border:1px solid rgba(212,175,55,.35) !important; border-radius:12px !important; box-shadow:0 40px 80px -50px rgba(0,0,0,.6) !important; }
+.sb-reviews-display-box, .sb-form-card{ background:#FFFDF8 !important; border:1px solid rgba(26,26,26,.08) !important; box-shadow:none !important; border-radius:10px !important; }
+.sb-field{ background:#FFFDF8 !important; border-radius:6px !important; }
+header nav{ border-radius:10px !important; background:rgba(246,241,231,.94) !important; box-shadow:none !important; }
+#sbMobileMenu{ border-radius:10px !important; }
+header nav .text-gray-500{ color:#4b5563 !important; }
+/* כפתורים: מלבנים עם פינות קטנות, בלי הילה */
+header nav a.rounded-full, main a.rounded-full, main button.rounded-full, form button.rounded-full, a.rounded-full, button.rounded-full, .sbx-shoot, .sb-shoot, .sb-submit-button, .sb-legal a, .sbx-modes, .sbx-mode, .sb-status, body > section.animate-fade-in a{ border-radius:8px !important; box-shadow:none !important; }
+.sb-legal a:hover, .sb-legal a:focus-visible{ transform:none; box-shadow:none; }
 .rounded-2xl, .rounded-3xl{ border-radius:10px !important; }
-.whatsapp-float{ border-radius:14px !important; box-shadow:0 8px 20px -10px rgba(0,0,0,.5) !important; }
-#accMainBtn{ box-shadow:none !important; }
-.sb-badge{ display:none !important; }
-[class*="tracking-[0.2em]"], [class*="tracking-[0.5em]"], .tracking-widest{ letter-spacing:.02em !important; }
-.hover\:bg-\[\#D4AF37\]:hover{ background-color:var(--sb-wood) !important; color:#fff !important; }
-.decoration-\[\#D4AF37\]{ text-decoration-color:var(--sb-wood) !important; }
-.sb-shoot{ outline:none; border:0 !important; letter-spacing:0 !important; }
-main .text-gray-400, main .text-gray-500, main .text-zinc-400, section .text-gray-400, section .text-gray-500, section .text-zinc-400, .sb-done{ color:var(--sb-muted) !important; }
-.underline{ color:var(--sb-muted) !important; }
-.text-zinc-500, .sb-consent-row, .sb-consent-row span{ color:var(--sb-muted) !important; }
-.sb-consent-row a, #cookieBanner a{ color:var(--sb-wood) !important; }
-/* קישורי רשתות */
-.social-btn, body > div.flex.justify-center .social-btn{ background:var(--sb-card) !important; border:1px solid var(--sb-line) !important; box-shadow:none !important; color:var(--sb-ink) !important; }
-/* פוטר */
-footer{ background:var(--sb-ink) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; color:var(--sb-paper) !important; border-top:0 !important; }
-footer .text-gray-400{ color:rgba(243,238,228,.75) !important; }
-footer h2, footer [class*="tracking-"]{ letter-spacing:.02em !important; }
-.sb-legal a{ background:transparent !important; border:1px solid rgba(243,238,228,.35) !important; color:var(--sb-paper) !important; }
-@media (max-width:767px){
-  body > section.animate-fade-in{ padding-top:8.5rem !important; }
-  .max-w-5xl, .sb-try-grid, #reviews > .max-w-6xl, .sb-faq > .max-w-4xl{ border-radius:10px !important; }
-  .sb-window{ padding:4rem 1.25rem !important; }
-}
+.gallery-item{ border-radius:6px !important; }
+/* ניגודיות טקסט על הנייר */
+.text-zinc-500, .sb-consent-row, .sb-consent-row span{ color:#5C564C !important; }
+.sb-consent-row a{ color:#7A5A12 !important; }
+.max-w-5xl .text-\[\#D4AF37\], .sb-try-grid .text-\[\#D4AF37\], #contact-form .text-\[\#D4AF37\], #reviews .text-\[\#D4AF37\], .sb-faq .text-\[\#D4AF37\], .sb-faq-num, .sb-step span{ color:#7A5A12 !important; }
+.max-w-5xl .text-gray-500, .max-w-5xl .text-gray-400, .sb-faq .text-gray-500, .sb-faq .text-gray-400, #reviews .text-zinc-400, #reviews .text-gray-400, .sb-try-grid .text-gray-500, #contact-form .text-gray-500, #contact-form .text-gray-400{ color:#4b5563 !important; }
+@media (max-width:767px){ .max-w-5xl, .sb-try-grid, #reviews > .max-w-6xl, .sb-faq > .max-w-4xl{ border-radius:10px !important; } }
 </style>
 </head>
 <body>
