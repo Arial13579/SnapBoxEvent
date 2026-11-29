@@ -123,5 +123,9 @@ h1, h2, h3, .serif, .hero h1 { font-style: normal !important; font-weight: 400; 
 .hero h1 { text-shadow: none; }
 .kicker { letter-spacing: .04em; font-size: 14px; }
 .brand { letter-spacing: .04em; }
-.btn, .cta-small, .home-link, .skip { border-radius: 8px !important; box-shadow: none !important; }
+.btn, .cta-small, .home-link, .skip { border-radius: 999px !important; box-shadow: none !important; }
+/* צורות רכות 2026-11-29 */
+.features li, .others a, .split img { border-radius: 22px !important; }
+.legal a { border-radius: 999px !important; }
+.cta-box { border-radius: 28px !important; }
 .btn:hover { transform: none; }
